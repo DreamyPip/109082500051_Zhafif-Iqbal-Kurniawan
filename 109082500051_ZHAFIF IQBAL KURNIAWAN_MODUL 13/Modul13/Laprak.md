@@ -1404,6 +1404,7 @@ int main() {
 
 ##### Output 1
 
+<img width="871" height="422" alt="Soal1_1" src="https://github.com/user-attachments/assets/1a75259d-fcbc-49b0-8f30-8a7872ae09b0" />
 
 
 Program ini mengimplementasikan struktur Multi Linked List ganda (doubly) bertipe integer, di mana setiap elemen induk menyimpan list anaknya masing-masing. Pada bagian main, program memasukkan tiga data induk (1, 2, 3), menambahkan elemen anak pada induk 1 dan 3, lalu mencetak struktur awal beserta jumlah induknya. Setelah itu, program menguji penghapusan anak bernilai 20 pada induk 1, menghapus induk 1 sekaligus seluruh sisa anaknya, hingga mengosongkan semua isi list memakai delAll.
@@ -1654,6 +1655,7 @@ int main() {
 
 ##### Output 1
 
+<img width="652" height="682" alt="Soal2_1" src="https://github.com/user-attachments/assets/8ac4ede4-c7f2-4856-b1ed-6c59d14eba3e" />
 
 
 Program ini mengimplementasikan Circular Linked List untuk menyimpan data mahasiswa yang terdiri dari nama, NIM, jenis kelamin, dan IPK, di mana pointer next pada elemen terakhir menunjuk kembali ke elemen pertama. Pada bagian main, program memasukkan delapan data mahasiswa menggunakan insertFirst dan insertLast, lalu menyisipkan data lainnya setelah NIM tertentu memakai findElm dan insertAfter hingga terurut dari NIM 01 sampai 08 sebelum menampilkannya ke layar.
