@@ -467,6 +467,7 @@ int main() {
 
 ##### Output 1
 
+<img width="851" height="361" alt="Soal_1" src="https://github.com/user-attachments/assets/319c0177-2c4e-45eb-8618-bce34883b1fe" />
 
 
 Program ini mengimplementasikan struktur data Graph tidak berarah menggunakan representasi Multi Linked List, di mana setiap simpul (A hingga H) menyimpan daftar sisi (edge) yang terhubung dua arah ke tetangganya. Pada bagian main, program membentuk graf sesuai ilustrasi modul, menampilkan daftar ketetanggaan setiap simpul, lalu menelusuri seluruh simpul mulai dari A menggunakan metode Depth First Search (DFS) secara rekursif dan Breadth First Search (BFS) menggunakan queue.
